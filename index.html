@@ -1,0 +1,95 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panel de Control | Ataraxia Óptica</title>
+
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <header>
+        <h1>Ataraxia Óptica</h1>
+        <p>Panel de control empresarial</p>
+    </header>
+
+    <main>
+        <section class="resumen">
+            <h2>Resumen general</h2>
+
+            <div class="tarjetas">
+                <div class="tarjeta">
+                    <h3>Ventas del mes</h3>
+                    <p>$85,400</p>
+                </div>
+
+                <div class="tarjeta">
+                    <h3>Productos disponibles</h3>
+                    <p>128</p>
+                </div>
+
+                <div class="tarjeta">
+                    <h3>Empleados</h3>
+                    <p>8</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="inventario">
+            <h2>Inventario</h2>
+
+            <input type="text" id="buscador"
+                   placeholder="Buscar producto...">
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Producto</th>
+                        <th>Cantidad</th>
+                        <th>Estado</th>
+                    </tr>
+                </thead>
+                <tbody id="tabla-inventario">
+                    <tr>
+                        <td>Armazones</td>
+                        <td>45</td>
+                        <td>Disponible</td>
+                    </tr>
+                    <tr>
+                        <td>Lentes oftálmicos</td>
+                        <td>60</td>
+                        <td>Disponible</td>
+                    </tr>
+                    <tr>
+                        <td>Lentes de sol</td>
+                        <td>23</td>
+                        <td>Disponible</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section class="empleados">
+            <h2>Rendimiento de empleados</h2>
+            <button id="boton-empleados">Mostrar / Ocultar empleados</button>
+
+            <div id="lista-empleados">
+                <p>Ana - Rendimiento: 95%</p>
+                <p>Carlos - Rendimiento: 88%</p>
+                <p>María - Rendimiento: 92%</p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Ataraxia Óptica - Panel administrativo</p>
+    </footer>
+
+    <script src="js/jquery-3.7.1.min.js"></script>
+    <script src="js/script.js"></script>
+
+</body>
+</html>
